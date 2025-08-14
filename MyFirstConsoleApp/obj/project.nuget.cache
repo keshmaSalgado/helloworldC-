@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Gf9UygT26/0=",
+  "success": true,
+  "projectFilePath": "E:\\GitHub\\helloworldC#\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\S_keshma\\.nuget\\packages\\passwordgenerator\\2.1.0\\passwordgenerator.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
